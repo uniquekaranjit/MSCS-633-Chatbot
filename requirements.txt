@@ -1,0 +1,10 @@
+Django==4.2.16
+chatterbot==1.0.8
+chatterbot_corpus==1.2.0
+spacy==3.7.4
+pyyaml==6.0.2
+sqlalchemy==1.4.49
+tqdm==4.66.5
+pytz==2024.2
+mathparse==0.1.2
+nltk==3.9.1
